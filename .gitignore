@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments and editors
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Experiment artifacts
+**/dataset/
+**/save/
+**/trainlogs/
+wandb/
+*.stats
+*.pt
+*.pth
+*.ckpt
+
+# Operating-system files
+.DS_Store
+Thumbs.db
